@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Video Scrubber</title>
+</head>
+<body>
+  <!-- <button onclick="startStop()">start/stop</button> -->
+  <div id="app-container">
+    <div id="video-container">
+      <canvas></canvas>
+    </div>
+    <input type="range" name="range" id="range" min="0" max="100" value="0">
+    <button onclick="loadVideo()">Load Left Video</button>
+    <h1 id="current-frame"></h1>
+  </div>
+  <script src="index.js"></script>
+  <script src="fileLoader.js"></script>
+</body>
+</html>

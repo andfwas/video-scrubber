@@ -1,0 +1,22 @@
+body {
+  background-color: black;
+}
+
+video,canvas {
+  width: 45%;
+}
+
+input {
+  width: 44%;
+  outline: none;
+}
+
+h1 {
+  font-size: 8.5vw;
+  color: antiquewhite;
+}
+
+#app-container {
+  display: flex;
+  flex-flow: column;
+}
